@@ -1,13 +1,12 @@
-Welcome to the testwiki wiki!
+# heading
 
 
-This is a paragraph
 
-# This is a heading
 
-[Python Home Page](https://www.python.org/)
+<!--
+Local Variables:
+mode: text
+tab-width: 4
+End:
 
-```
-	import sys
-      	       print(sys.argv(0)
-```
+-->

@@ -34,7 +34,7 @@ Downloads page. Here you will find downloads for Windows and macOS on the left-h
 
 If your version of Windows or macOS is too old, like older than Windows 7 or macOS 10.9, you may be able to use one of several ported software installers.
 
-On macOS, these are Hombrew and Macports. Macports tends to work better than Homebrew fpr installing on older versions of macOS.
+On macOS, these are Hombrew and Macports. Macports tends to work better than Homebrew for installing on older versions of macOS.
 
 For Macports, visit [[Macports official site|https://www.macports.org]]
 

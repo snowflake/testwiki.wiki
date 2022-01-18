@@ -30,4 +30,19 @@ Python 3 comes as standard on recent versions of macOS, in the last 3 years or s
 be on Windows for computers from some vendors.
 
 If not, visit the [[official Python site|https://www.python.org/]] and open the
-Downloads page. Here you will find downloads for Windows and macOS. Follow the instructions to install it.
+Downloads page. Here you will find downloads for Windows and macOS on the left-hand tabs in the main box. Follow the instructions to install it.
+
+Of your version of Windows or macOS is too old, like older than Windows 7 or macOS 10.9, you may be able to use one of several ported software installers.
+
+On macOS, these are Hombrew and Macports. Macports tends to work better than Homebrew fpr installing on older MacOS.
+
+For Macports, visit [[Macports official site|https://www.macports.org]]
+
+For Homebrew, visit [[Homebrew official site|https://brew.sh/]]
+
+And follow the instructions to get going with Python 3. Amittedly, it is more complicated than installing from the official Python site.
+
+### Installing on Linux and FreeBSD
+
+Use the package manager that comes with these operating systems. Example:
+ ```apt-get``` on some Linuxes, and ```pkg on FreeBSD.

@@ -7,9 +7,9 @@ This progam requires Python3 version 3.7 or later versions.
 Python3 is avalable as standard on recent versions of macOS.
 
 Python3 for Windows and macOS can be downloaded from:
-```
+
 (https://www.python.org)
-```
+
 It can also be obtained using your operating system's package manager.
 
 On Linux there is apt-get and several others.

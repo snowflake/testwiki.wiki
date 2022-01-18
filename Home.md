@@ -5,6 +5,9 @@
 
 [[Hello this is a link|Test-new-page]]
 
+[[Python|Python.md] guides you on installing Python, and how to tell if you aalready have it on your operating system.
+
+
 
 ```python
 	import sys

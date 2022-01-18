@@ -1,7 +1,7 @@
 
 # heading
 
-[Herea a link to the same page](/Home.md)
+[Herea a link to the same page](./Home.md)
 
 ```python
 	import sys

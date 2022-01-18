@@ -2,11 +2,10 @@
 
 
 
-
-<!--
-Local Variables:
-mode: text
-tab-width: 4
-End:
-
--->
+```python
+import sys
+print('hello')
+if True:
+	print('true')
+	
+```

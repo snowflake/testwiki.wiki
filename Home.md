@@ -5,6 +5,8 @@
 
 [[Hello this is a link|Test-new-page]]
 
+[[Some docs|Here-is-some-docs]]
+
 [[Python Guide|Python]] guides you on installing Python, and how to tell if you aalready have it on your operating system.
 
 

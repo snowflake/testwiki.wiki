@@ -32,9 +32,9 @@ be on Windows for computers from some vendors.
 If not, visit the [[official Python site|https://www.python.org/]] and open the
 Downloads page. Here you will find downloads for Windows and macOS on the left-hand tabs in the main box. Follow the instructions to install it.
 
-Of your version of Windows or macOS is too old, like older than Windows 7 or macOS 10.9, you may be able to use one of several ported software installers.
+If your version of Windows or macOS is too old, like older than Windows 7 or macOS 10.9, you may be able to use one of several ported software installers.
 
-On macOS, these are Hombrew and Macports. Macports tends to work better than Homebrew fpr installing on older MacOS.
+On macOS, these are Hombrew and Macports. Macports tends to work better than Homebrew fpr installing on older versions of macOS.
 
 For Macports, visit [[Macports official site|https://www.macports.org]]
 

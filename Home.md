@@ -3,7 +3,7 @@
 
 [Herea a link to the same page](./Home.html)
 
-[[Hello this is a link|Home]]
+[[Hello this is a link|Test-new-page]]
 
 
 ```python

@@ -24,7 +24,7 @@ If you get a message similar to the one above and the version is OK, then Python
 
 Otherwise you will need to install Python 3 from the Python web site.
 
-### Installing Python on Windows and macOS
+### Installing Python 3 on Windows and macOS
 
 Python 3 comes as standard on recent versions of macOS, in the last 3 years or so ???. It may also
 be on Windows for computers from some vendors.
@@ -42,7 +42,7 @@ For Homebrew, visit [[Homebrew official site|https://brew.sh/]]
 
 And follow the instructions to get going with Python 3. Amittedly, it is more complicated than installing from the official Python site.
 
-### Installing on Linux and FreeBSD
+### Installing Python 3 on Linux and FreeBSD
 
 Use the package manager that comes with these operating systems. Example:
  ```apt-get``` on some Linuxes, and ```pkg``` on FreeBSD.

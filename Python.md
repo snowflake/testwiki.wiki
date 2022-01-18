@@ -9,7 +9,7 @@ command line on Linux and FreeBSD.
 
 At the prompt, type: ```python3 -V``` 
 
-With luck, a message will be displayed similar to this on
+With luck, a message will be displayed similar to this one
 
 ```
 	Python 3.8.12

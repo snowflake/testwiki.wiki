@@ -8,7 +8,7 @@ Python3 is avalable as standard on recent versions of macOS.
 
 Python3 for Windows and macOS can be downloaded from:
 ```
-https://www.python.org
+[https://www.python.org]
 ```
 It can also be obtained using your operating system's package manager.
 

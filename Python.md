@@ -45,4 +45,4 @@ And follow the instructions to get going with Python 3. Amittedly, it is more co
 ### Installing on Linux and FreeBSD
 
 Use the package manager that comes with these operating systems. Example:
- ```apt-get``` on some Linuxes, and ```pkg on FreeBSD.
+ ```apt-get``` on some Linuxes, and ```pkg``` on FreeBSD.

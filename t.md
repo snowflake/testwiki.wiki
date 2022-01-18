@@ -2,6 +2,9 @@
 
 # Pension calculator for UK State Pension from the DWP
 
+For full documentation, visit (https://github.com/snowflake/testwiki/wiki)
+
+
 This progam requires Python3 version 3.7 or later versions.
 
 Python3 is avalable as standard on recent versions of macOS.

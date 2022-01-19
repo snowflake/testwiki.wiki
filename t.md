@@ -18,8 +18,8 @@ foo this is some testthis is more test djdjdjdllld ldldl lddll slsllsl slslsl dj
 
 <pre>
 import sys
-	for i in sys.stdin:
-		print(i)
+for i in sys.stdin:
+    print(i)
 </pre>
 
 

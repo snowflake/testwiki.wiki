@@ -16,9 +16,10 @@ foo this is some testthis is more test djdjdjdllld ldldl lddll slsllsl slslsl dj
 	ksksksk
 	sksksk
 
-```python
+<pre>
 import sys
 	for i in sys.stdin:
 		print(i)
-```
+</pre>
+
 

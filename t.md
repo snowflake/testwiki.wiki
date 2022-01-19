@@ -17,7 +17,7 @@ foo this is some testthis is more test djdjdjdllld ldldl lddll slsllsl slslsl dj
 	sksksk
 
 ```python
-	import sys
+import sys
 	for i in sys.stdin:
 		print(i)
 ```

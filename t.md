@@ -15,4 +15,10 @@ foo this is some testthis is more test djdjdjdllld ldldl lddll slsllsl slslsl dj
 	ksksks
 	ksksksk
 	sksksk
-	
+
+```python
+	import sys
+	for i in sys.stdin:
+		print(i)
+```
+

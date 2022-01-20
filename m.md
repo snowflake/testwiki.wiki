@@ -2,7 +2,7 @@
 
 ## jump to here
 
-[Test junk to x.md](x)
+[Test junk to README](README)
 
 This is a paragraph This is a paragraph This is a paragraph This is a
 paragraph This is a paragraph This is a paragraph This is a paragraph

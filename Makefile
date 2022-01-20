@@ -1,6 +1,7 @@
 all:
-	git add *.md
-	git commit -m 'auto commit'
+	git add *.md m.html Makefile
+
+	git commit -m 'auto commit' 
 	git push
 
 m:

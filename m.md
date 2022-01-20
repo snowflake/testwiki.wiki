@@ -1,4 +1,4 @@
-# This is a test of pandoc conversion of html to gfm
+# *This is a test of pandoc conversion of html to gfm*
 
 ## jump to here
 

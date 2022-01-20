@@ -1,3 +1,5 @@
+# This is a test of pandoc conversion of html to gfm
+
 This is a paragraph This is a paragraph This is a paragraph This is a
 paragraph This is a paragraph This is a paragraph This is a paragraph
 This is a paragraph This is a paragraph This is a paragraph This is a

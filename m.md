@@ -15,7 +15,7 @@ paragraph
 
     kaksks ksksks
 
-    *This is a paragraph* This is a paragraph This is a paragraph This
+    *emphaisie This is a paragraph* **This is a paragraph in bold** This
     is a paragraph This is a paragraph This is a paragraph This is a
     paragraph This is a paragraph This is a paragraph This is a
     paragraph This is a paragraph This is a paragraph This is a
@@ -25,4 +25,4 @@ paragraph
     paragraph This is a paragraph This is a paragraph This is a
     paragraph This is a paragraph This is a paragraph This is a
     paragraph This is a paragraph This is a paragraph This is a
-    paragraph This is a paragraph
+    paragraph This is a paragraph This is a paragraph

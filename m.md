@@ -8,7 +8,7 @@
 
             README
 
-[README](README)
+[README too](README)
 
 This is a paragraph This is a paragraph This is a paragraph This is a
 paragraph This is a paragraph This is a paragraph This is a paragraph

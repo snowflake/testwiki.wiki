@@ -18,13 +18,13 @@ Go to [[our software repository on GitHub|https://github.com/snowflake/ukpension
 if you are not already viewing this document there.
 
 On the roght-hand-side of the page, under Releases, click on the release
-next to the ```Latest``` icon.
+next to the `Latest` icon.
 
 This takes you to the releases page.
 
-On the left hand side, under Assets, you should see 2 ```source code``` links.
+On the left hand side, under Assets, you should see 2 `source code` links.
 If these are not shown, click on the triangle next to Assets.
-To download the software, click on ```Source code (zip)``` or ```Source code (tar.gz) deoending on which format of archive you want
+To download the software, click on `Source code (zip)` or `Source code (tar.gz)` deoending on which format of archive you want
 
 ## Installing the program
 

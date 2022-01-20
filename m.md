@@ -10,6 +10,8 @@
 
 [README too](README)
 
+[README too in span](README)
+
 This is a paragraph This is a paragraph This is a paragraph This is a
 paragraph This is a paragraph This is a paragraph This is a paragraph
 This is a paragraph This is a paragraph This is a paragraph This is a

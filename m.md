@@ -12,7 +12,7 @@
 
 -   [README too in span](README)
 
--   [Link to README # running the program](READEE#running-the%20progam)
+-   [Link to README # running the program](README#running-the-progam)
 
 This is a paragraph This is a paragraph This is a paragraph This is a
 paragraph This is a paragraph This is a paragraph This is a paragraph

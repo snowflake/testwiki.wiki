@@ -203,3 +203,8 @@ paragraph
     ajajajaj
 
 Heres a span this is in a span
+
+|              |                 |
+|--------------|-----------------|
+| Hello        | Goodbye         |
+| Guten Morgen | Auf Wiedersehen |

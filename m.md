@@ -34,7 +34,7 @@ paragraph
 -   Test next to the bullet
     1.  this is a numbered list
     2.  This us the next entry
-    3.  [Wkikpedia](https://en.wiipedia.org)
+    3.  [Wkikpedia](https://en.wikipedia.org)
 
     -   List within a liet
     -   Another line

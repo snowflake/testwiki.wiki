@@ -2,7 +2,7 @@
 
 ## jump to here
 
-[Test junk to README](README)
+[Test jump to README](README)
 
              python3 pension.py
 
@@ -189,7 +189,7 @@ paragraph This is a paragraph This is a paragraph This is a paragraph
 This is a paragraph This is a paragraph This is a paragraph This is a
 paragraph
 
-[Jump to previous here id](#jump-to-here)
+[Jump to previous here id](med-wiki#jump-to-here)
 
     firstline
     second lie

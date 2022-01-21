@@ -2,7 +2,7 @@
 
 == jump to here ==
 
-[[README|Test junk to README]]
+[[README|Test jump to README]]
 
 <pre>         python3 pension.py</pre>
 <ul>
